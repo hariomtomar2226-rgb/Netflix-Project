@@ -16,6 +16,7 @@ Hariom Tomar
 Hariom Tomar
 Hariom Tomar
 Hariom Tomar
+Hariom Tomar
 ect focused on analyzing Netflix user demographics, subscription preferences, revenue performance, geographic distribution, and customer growth through an interactive Power BI dashboard.
 
 ## 📌 Project Overview
