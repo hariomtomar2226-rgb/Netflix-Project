@@ -2,7 +2,8 @@
 
 **Tools:** MySQL | Excel | Power BI | DAX
 
-An end-to-end data analytics project focused on analyzing Netflix user demographics, subscription preferences, revenue performance, geographic distribution, and customer growth through an interactive Power BI dashboard.
+An end-to-end data analytics projHariom Tomar
+ect focused on analyzing Netflix user demographics, subscription preferences, revenue performance, geographic distribution, and customer growth through an interactive Power BI dashboard.
 
 ## 📌 Project Overview
 
