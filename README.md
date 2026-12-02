@@ -3,6 +3,7 @@
 **Tools:** MySQL | Excel | Power BI | DAX
 
 An end-to-end data analytics projHariom Tomar
+Hariom Tomar
 ect focused on analyzing Netflix user demographics, subscription preferences, revenue performance, geographic distribution, and customer growth through an interactive Power BI dashboard.
 
 ## 📌 Project Overview
