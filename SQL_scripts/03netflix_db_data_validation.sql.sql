@@ -2,11 +2,9 @@
 
 # RECORD COUNT VALIDATION
 
-SELECT(
-SELECT COUNT(*) AS source_records
-FROM netflix_staged.stg_netflixuser_base)  AS source_records,
-(SELECT COUNT(*) AS target_records
-FROM netflix_db.netflix_user_base)  as  imported_records;
+SELECT
+      (SELECT COUNT(*) FROM netflix_staged.stg_netflixuser_base)  AS source_records,
+      (SELECT COUNT(*) FROM netflix_db.netflix_user_base)  AS  imported_records  ;
 
 
 # NULL CHECK 
