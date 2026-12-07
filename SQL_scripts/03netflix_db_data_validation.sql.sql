@@ -45,7 +45,7 @@ WHERE monthly_revenue<0 ;
 
 SELECT(
 SELECT SUM(Monthly_Revenue)
-FROM netflix.netflixuser_base) AS source_revenue,
+FROM netflix_staged.stg_netflixuser_base) AS source_revenue,
 (SELECT SUM(monthly_revenue) 
 FROM netflix_db.netflix_user_base) AS target_revenue ;
 
