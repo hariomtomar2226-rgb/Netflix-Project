@@ -1,6 +1,7 @@
 # 🎬 Netflix User Analytics Dashboard
 
-Hariom Tomar
+Hariom Tomar | hariom tomar
+
 
 **Tools:** MySQL | Excel | Power BI | DAX
 
